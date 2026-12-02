@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kitaplığım</string>
+    <string name="add_book">Kitap Ekle</string>
+    <string name="no_books">Henüz kitap eklenmedi.\nSağ alttaki + butonuna basın.</string>
+</resources>

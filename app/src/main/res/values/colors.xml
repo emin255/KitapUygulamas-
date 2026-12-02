@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#37474F</color>
+    <color name="colorPrimaryDark">#263238</color>
+    <color name="colorAccent">#78909C</color>
+    <color name="background">#FFFFFF</color>
+    <color name="readerBackground">#FEFEFE</color>
+    <color name="textPrimary">#1C1C1C</color>
+    <color name="textSecondary">#6B6B6B</color>
+    <color name="typeBadge">#90A4AE</color>
+    <color name="divider">#EEEEEE</color>
+</resources>
